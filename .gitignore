@@ -18,6 +18,8 @@ sketchy-skill-*.zip
 # Local tooling
 .claude/
 CLAUDE.md
+.pi-smartread/
+.pi-smartread.tags.cache/
 
 # Types the Claude Code engine writes beside a loaded plugin
 claude-code/.claude-plugin/types/
